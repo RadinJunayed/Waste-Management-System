@@ -1,5 +1,5 @@
 # Plastic Waste Management System
-### Self-Supervised Learning and Pseudo-Labeling for Non-Biodegradable Waste Detection
+### Self-Supervised Learning and Semi-Supervised Learning (Pseudo-Labeling) for Non-Biodegradable Waste Detection
 
 ## Project Overview
 
