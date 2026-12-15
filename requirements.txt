@@ -1,0 +1,17 @@
+torch
+torchvision
+ultralytics
+roboflow
+timm
+numpy
+pandas
+Pillow
+opencv-python
+albumentations
+PyYAML
+matplotlib
+seaborn
+tqdm
+scikit-learn
+wandb
+tensorboard
